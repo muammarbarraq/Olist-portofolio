@@ -1,0 +1,51 @@
+{
+  "audit_segments": [
+    {
+      "segment": "1_left_tail_pre_2017_01_09",
+      "all_orders": 375,
+      "deliv_orders": 311.0,
+      "deliv_gmv": 50305.13,
+      "deliv_item_gmv": 43585.94,
+      "deliv_items": 362.0,
+      "min_date": "2016-09-04",
+      "max_date": "2017-01-08"
+    },
+    {
+      "segment": "2_clean_active_window",
+      "all_orders": 97845,
+      "deliv_orders": 94997.0,
+      "deliv_gmv": 15216408.28,
+      "deliv_item_gmv": 13041933.81,
+      "deliv_items": 108516.0,
+      "min_date": "2017-01-09",
+      "max_date": "2018-08-19"
+    },
+    {
+      "segment": "3_right_tail_post_2018_08_19",
+      "all_orders": 1221,
+      "deliv_orders": 1170.0,
+      "deliv_gmv": 157750.24,
+      "deliv_item_gmv": 135978.36,
+      "deliv_items": 1319.0,
+      "min_date": "2018-08-20",
+      "max_date": "2018-10-17"
+    }
+  ],
+  "clean_start": "2017-01-09",
+  "clean_end": "2018-08-19",
+  "clean_days": 588,
+  "clean_weeks": 84,
+  "zero_order_days": 0,
+  "clean_deliv_orders": 94997,
+  "clean_deliv_gmv": 15216408.28,
+  "clean_item_gmv": 13041933.81,
+  "clean_items_sold": 108516,
+  "clean_aov": 160.18,
+  "mean_daily_orders": 161.56,
+  "mean_daily_gmv": 25878.25,
+  "mean_weekly_orders": 1130.92,
+  "mean_weekly_gmv": 181147.72,
+  "q1_2018_weekly_gmv": 246093.45,
+  "q2_2018_weekly_gmv": 251539.8,
+  "jul_aug_2018_weekly_gmv": 261019.44
+}

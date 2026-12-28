@@ -1,0 +1,7 @@
+rfm_segment,customers,total_gmv,avg_clv,median_clv,avg_aov,avg_recency_days,avg_freq,avg_review,late_rate_pct,top_cat,cust_pct,gmv_pct
+Champions & Loyal Repeat,861,379352.83,440.6,335.97,192.81,119.98,2.37,4.25,7.48,bed_bath_table,0.92,2.46
+Potential Loyalists (2x Repeat),1940,485601.79,250.31,179.74,125.16,265.56,2.0,4.18,6.8,bed_bath_table,2.08,3.15
+High-Value One-Timers (Whales),8469,5382426.02,635.54,469.89,635.54,241.3,1.0,4.02,9.49,health_beauty,9.07,34.9
+Recent One-Timers (Active Window),21581,2435555.23,112.86,97.67,112.86,60.87,1.0,4.3,6.32,health_beauty,23.12,15.79
+At-Risk One-Timers (121-300d),34428,3857671.05,112.05,96.43,112.05,209.39,1.0,4.03,11.88,bed_bath_table,36.88,25.01
+Hibernating / Lost One-Timers (>300d),26079,2883856.73,110.58,93.48,110.58,424.8,1.0,4.23,4.44,bed_bath_table,27.93,18.7

@@ -1,0 +1,193 @@
+{
+  "trend_strength": 0.7349,
+  "seasonal_strength": 0.2672,
+  "peak_dow": "Senin",
+  "peak_dow_gmv": 29222.22,
+  "peak_dow_orders": 180.1,
+  "peak_dow_idx": 115.31,
+  "trough_dow": "Sabtu",
+  "trough_dow_gmv": 19444.93,
+  "trough_dow_orders": 119.99,
+  "trough_dow_idx": 76.73,
+  "peak_trough_ratio": 1.5,
+  "weekday_vs_weekend_gmv_pct": 35.4,
+  "weekday_vs_weekend_orders_pct": 33.6,
+  "payday_lift_days1_10_vs_21_31_pct": 4.61,
+  "month_phases": [
+    {
+      "month_phase": "Awal Bulan (Tgl 1-10)",
+      "days": 192,
+      "avg_orders": 165.39583333333334,
+      "avg_gmv": 26871.814427083333,
+      "rel_trend_idx": 101.96
+    },
+    {
+      "month_phase": "Tengah Bulan (Tgl 11-20)",
+      "days": 199,
+      "avg_orders": 162.44221105527637,
+      "avg_gmv": 26063.565829145726,
+      "rel_trend_idx": 101.46
+    },
+    {
+      "month_phase": "Akhir Bulan (Tgl 21-31)",
+      "days": 190,
+      "avg_orders": 145.0421052631579,
+      "avg_gmv": 23039.916105263157,
+      "rel_trend_idx": 97.47
+    }
+  ],
+  "events": [
+    {
+      "event": "Black Friday 2017 (Puncak 1 Hari)",
+      "window": "2017-11-24 s.d. 2017-11-24",
+      "days": 1,
+      "total_orders": 1147,
+      "total_gmv": 175320.05,
+      "avg_daily_orders": 1147.0,
+      "baseline_daily_orders": 163.2,
+      "orders_mult": 7.03,
+      "orders_pct_diff": 602.8,
+      "avg_daily_gmv": 175320.05,
+      "baseline_daily_gmv": 27598.92,
+      "gmv_mult": 6.35,
+      "gmv_pct_diff": 535.2
+    },
+    {
+      "event": "Cyber Week 2017 (7 Hari BF+Cyber)",
+      "window": "2017-11-24 s.d. 2017-11-30",
+      "days": 7,
+      "total_orders": 3357,
+      "total_gmv": 492786.25,
+      "avg_daily_orders": 479.6,
+      "baseline_daily_orders": 163.2,
+      "orders_mult": 2.94,
+      "orders_pct_diff": 193.8,
+      "avg_daily_gmv": 70398.04,
+      "baseline_daily_gmv": 27598.92,
+      "gmv_mult": 2.55,
+      "gmv_pct_diff": 155.1
+    },
+    {
+      "event": "Post-BF Hangover (1-14 Des 2017)",
+      "window": "2017-12-01 s.d. 2017-12-14",
+      "days": 14,
+      "total_orders": 3260,
+      "total_gmv": 505964.43,
+      "avg_daily_orders": 232.9,
+      "baseline_daily_orders": 163.2,
+      "orders_mult": 1.43,
+      "orders_pct_diff": 42.7,
+      "avg_daily_gmv": 36140.32,
+      "baseline_daily_gmv": 27598.92,
+      "gmv_mult": 1.31,
+      "gmv_pct_diff": 30.9
+    },
+    {
+      "event": "Late Dec Holiday Dip (15-31 Des 2017)",
+      "window": "2017-12-15 s.d. 2017-12-31",
+      "days": 17,
+      "total_orders": 2253,
+      "total_gmv": 337886.78,
+      "avg_daily_orders": 132.5,
+      "baseline_daily_orders": 163.2,
+      "orders_mult": 0.81,
+      "orders_pct_diff": -18.8,
+      "avg_daily_gmv": 19875.69,
+      "baseline_daily_gmv": 27598.92,
+      "gmv_mult": 0.72,
+      "gmv_pct_diff": -28.0
+    },
+    {
+      "event": "Carnival 2018 (9-14 Feb 2018)",
+      "window": "2018-02-09 s.d. 2018-02-14",
+      "days": 6,
+      "total_orders": 1265,
+      "total_gmv": 182112.3,
+      "avg_daily_orders": 210.8,
+      "baseline_daily_orders": 231.4,
+      "orders_mult": 0.91,
+      "orders_pct_diff": -8.9,
+      "avg_daily_gmv": 30352.05,
+      "baseline_daily_gmv": 34688.83,
+      "gmv_mult": 0.87,
+      "gmv_pct_diff": -12.5
+    },
+    {
+      "event": "Pra-Dia das Maes 2018 (1-12 Mei 2018)",
+      "window": "2018-05-01 s.d. 2018-05-12",
+      "days": 12,
+      "total_orders": 3237,
+      "total_gmv": 535558.33,
+      "avg_daily_orders": 269.8,
+      "baseline_daily_orders": 225.8,
+      "orders_mult": 1.19,
+      "orders_pct_diff": 19.5,
+      "avg_daily_gmv": 44629.86,
+      "baseline_daily_gmv": 37618.58,
+      "gmv_mult": 1.19,
+      "gmv_pct_diff": 18.6
+    },
+    {
+      "event": "Mogok Sopir Truk Brasil (21-31 Mei 2018)",
+      "window": "2018-05-21 s.d. 2018-05-31",
+      "days": 11,
+      "total_orders": 1502,
+      "total_gmv": 261927.52,
+      "avg_daily_orders": 136.5,
+      "baseline_daily_orders": 254.6,
+      "orders_mult": 0.54,
+      "orders_pct_diff": -46.4,
+      "avg_daily_gmv": 23811.59,
+      "baseline_daily_gmv": 42060.12,
+      "gmv_mult": 0.57,
+      "gmv_pct_diff": -43.4
+    },
+    {
+      "event": "Pra-Dia dos Namorados 2018 (1-11 Jun)",
+      "window": "2018-06-01 s.d. 2018-06-11",
+      "days": 11,
+      "total_orders": 2230,
+      "total_gmv": 395501.1,
+      "avg_daily_orders": 202.7,
+      "baseline_daily_orders": 211.1,
+      "orders_mult": 0.96,
+      "orders_pct_diff": -4.0,
+      "avg_daily_gmv": 35954.65,
+      "baseline_daily_gmv": 35747.42,
+      "gmv_mult": 1.01,
+      "gmv_pct_diff": 0.6
+    }
+  ],
+  "top5_days": [
+    {
+      "order_date": "2017-11-24",
+      "orders": 1147,
+      "delivered_gmv": 175320.05,
+      "aov": 152.85
+    },
+    {
+      "order_date": "2017-11-25",
+      "orders": 487,
+      "delivered_gmv": 70996.66,
+      "aov": 145.78
+    },
+    {
+      "order_date": "2018-05-16",
+      "orders": 351,
+      "delivered_gmv": 63957.96,
+      "aov": 182.22
+    },
+    {
+      "order_date": "2018-08-06",
+      "orders": 363,
+      "delivered_gmv": 62794.74,
+      "aov": 172.99
+    },
+    {
+      "order_date": "2018-05-07",
+      "orders": 363,
+      "delivered_gmv": 60805.36,
+      "aov": 167.51
+    }
+  ]
+}

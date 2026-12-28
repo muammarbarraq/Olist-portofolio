@@ -1,0 +1,7 @@
+Model,CV_Mean_WAPE,CV_Std_WAPE,CV_Mean_MAPE,CV_Mean_RMSE
+Seasonal Naive (DOW),15.83,6.43,17.48,6922.86
+Hybrid Ensemble (ETS+Ridge),16.56,4.93,18.34,7176.58
+Ridge Regression (ML),16.64,5.35,19.0,7328.87
+Holt-Winters ETS (Damped),17.23,4.98,18.53,7305.47
+SARIMAX + Exog,17.6,6.85,20.37,7627.13
+HistGradientBoosting (ML),18.49,2.74,20.96,8334.67

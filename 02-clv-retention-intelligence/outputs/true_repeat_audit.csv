@@ -1,0 +1,2 @@
+total_unique_customers,raw_repeat_customers,raw_repeat_rate_pct,same_day_only_customers,true_repeat_gt24h_customers,true_repeat_gt24h_pct,true_repeat_gt7d_customers,true_repeat_gt7d_pct,pct_of_repeats_same_day
+93358,2801.0,3.0,810.0,1991.0,2.13,1837.0,1.97,28.92

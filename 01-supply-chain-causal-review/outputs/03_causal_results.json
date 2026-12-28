@@ -1,0 +1,275 @@
+{
+  "n_obs": 94443,
+  "national_avg_review": 4.1537,
+  "national_1star_pct": 9.79,
+  "ontime_avg_review": 4.2935,
+  "late_avg_review": 2.563,
+  "ontime_1star_pct": 6.59,
+  "late_1star_pct": 46.27,
+  "buckets_raw": [
+    {
+      "delay_bucket": "01_Early >10d",
+      "orders": 55830,
+      "avg_review": 4.322138635142396,
+      "pct_1star": 6.476804585348379,
+      "pct_5star": 64.01755328676339,
+      "med_actual_lead": 9.131035879629628,
+      "share_pct": 59.11502175915631
+    },
+    {
+      "delay_bucket": "02_Early 4-10d",
+      "orders": 24424,
+      "avg_review": 4.270021290533901,
+      "pct_1star": 6.5427448411398625,
+      "pct_5star": 60.616606616442844,
+      "med_actual_lead": 10.932390046296295,
+      "share_pct": 25.861101405080312
+    },
+    {
+      "delay_bucket": "03_Early 1-3d",
+      "orders": 5125,
+      "avg_review": 4.13190243902439,
+      "pct_1star": 7.765853658536585,
+      "pct_5star": 55.10243902439025,
+      "med_actual_lead": 15.139699074074073,
+      "share_pct": 5.426553582584204
+    },
+    {
+      "delay_bucket": "04_On-Time (0d)",
+      "orders": 1437,
+      "avg_review": 4.154488517745302,
+      "pct_1star": 7.515657620041753,
+      "pct_5star": 55.46276965901183,
+      "med_actual_lead": 18.338472222222222,
+      "share_pct": 1.5215526825704393
+    },
+    {
+      "delay_bucket": "05_Late 1-2d",
+      "orders": 2088,
+      "avg_review": 3.9152298850574714,
+      "pct_1star": 10.296934865900383,
+      "pct_5star": 46.74329501915709,
+      "med_actual_lead": 21.457424768518518,
+      "share_pct": 2.2108573425240623
+    },
+    {
+      "delay_bucket": "06_Late 3-5d",
+      "orders": 1460,
+      "avg_review": 2.8047945205479454,
+      "pct_1star": 38.76712328767123,
+      "pct_5star": 25.410958904109588,
+      "med_actual_lead": 24.952997685185185,
+      "share_pct": 1.5459059962093538
+    },
+    {
+      "delay_bucket": "07_Late 6-10d",
+      "orders": 1852,
+      "avg_review": 1.8903887688984882,
+      "pct_1star": 64.41684665226782,
+      "pct_5star": 10.367170626349893,
+      "med_actual_lead": 30.00853587962963,
+      "share_pct": 1.960971167794331
+    },
+    {
+      "delay_bucket": "08_Late 11-20d",
+      "orders": 1381,
+      "avg_review": 1.6603910209992758,
+      "pct_1star": 70.16654598117307,
+      "pct_5star": 6.227371469949312,
+      "med_actual_lead": 38.27997685185185,
+      "share_pct": 1.4622576580582998
+    },
+    {
+      "delay_bucket": "09_Late >20d",
+      "orders": 846,
+      "avg_review": 1.7541371158392436,
+      "pct_1star": 69.26713947990544,
+      "pct_5star": 8.156028368794328,
+      "med_actual_lead": 53.67588541666667,
+      "share_pct": 0.8957784060226803
+    }
+  ],
+  "buckets_controlled": [
+    {
+      "delay_bucket": "01_Early >10d",
+      "coef_vs_ontime": 0.1913,
+      "se": 0.032,
+      "adj_score": 4.3457
+    },
+    {
+      "delay_bucket": "02_Early 4-10d",
+      "coef_vs_ontime": 0.1204,
+      "se": 0.0324,
+      "adj_score": 4.2749
+    },
+    {
+      "delay_bucket": "03_Early 1-3d",
+      "coef_vs_ontime": -0.0144,
+      "se": 0.0358,
+      "adj_score": 4.1401
+    },
+    {
+      "delay_bucket": "04_On-Time (0d)",
+      "coef_vs_ontime": 0.0,
+      "se": 0.0,
+      "adj_score": 4.154488517745302
+    },
+    {
+      "delay_bucket": "05_Late 1-2d",
+      "coef_vs_ontime": -0.2216,
+      "se": 0.0426,
+      "adj_score": 3.9329
+    },
+    {
+      "delay_bucket": "06_Late 3-5d",
+      "coef_vs_ontime": -1.3327,
+      "se": 0.0538,
+      "adj_score": 2.8218
+    },
+    {
+      "delay_bucket": "07_Late 6-10d",
+      "coef_vs_ontime": -2.2335,
+      "se": 0.0453,
+      "adj_score": 1.921
+    },
+    {
+      "delay_bucket": "08_Late 11-20d",
+      "coef_vs_ontime": -2.4576,
+      "se": 0.0452,
+      "adj_score": 1.6969
+    },
+    {
+      "delay_bucket": "09_Late >20d",
+      "coef_vs_ontime": -2.3541,
+      "se": 0.055,
+      "adj_score": 1.8004
+    }
+  ],
+  "model_1a_ols": {
+    "r2": 0.1868,
+    "adj_r2": 0.1864,
+    "coefs": {
+      "Intercept": {
+        "coef": 5.1558,
+        "se": 0.1419,
+        "t": 36.33,
+        "p": 5.649180931813697e-289
+      },
+      "is_late": {
+        "coef": -0.9091,
+        "se": 0.0269,
+        "t": -33.83,
+        "p": 6.222460273296702e-251
+      },
+      "delay_pos_cap": {
+        "coef": -0.0312,
+        "se": 0.0024,
+        "t": -13.09,
+        "p": 3.654805010056799e-39
+      },
+      "actual_lead_cap": {
+        "coef": -0.0291,
+        "se": 0.0008,
+        "t": -37.42,
+        "p": 1.596441880718634e-306
+      },
+      "log_price": {
+        "coef": -0.0112,
+        "se": 0.0066,
+        "t": -1.69,
+        "p": 0.09021130731029568
+      },
+      "freight_ratio_cap": {
+        "coef": -0.0409,
+        "se": 0.0227,
+        "t": -1.8,
+        "p": 0.07138395359800746
+      },
+      "item_count": {
+        "coef": -0.3078,
+        "se": 0.0119,
+        "t": -25.76,
+        "p": 2.571743585438847e-146
+      }
+    }
+  },
+  "model_1b_std": {
+    "is_late": {
+      "coef": -0.9091,
+      "se": 0.0269
+    },
+    "delay_pos_z": {
+      "coef": -0.1127,
+      "se": 0.0086
+    },
+    "actual_lead_cap_z": {
+      "coef": -0.2544,
+      "se": 0.0068
+    }
+  },
+  "ontime_only_actual_vs_buffer": {
+    "actual_lead_cap": {
+      "coef": -0.0271,
+      "se": 0.0008,
+      "p": 1.586324322944848e-227
+    },
+    "delay_days": {
+      "coef": 0.0006,
+      "se": 0.0006,
+      "p": 0.2810525592848633
+    }
+  },
+  "model_2_logit": {
+    "pseudo_r2": 0.176,
+    "coefs": {
+      "is_late": {
+        "logit": 1.4577,
+        "odds_ratio": 4.296,
+        "ame_pp": 10.5,
+        "p": 2.2598458071107242e-259
+      },
+      "delay_pos_cap": {
+        "logit": 0.0363,
+        "odds_ratio": 1.037,
+        "ame_pp": 0.26,
+        "p": 6.799489705403464e-21
+      },
+      "actual_lead_cap": {
+        "logit": 0.0438,
+        "odds_ratio": 1.045,
+        "ame_pp": 0.32,
+        "p": 6.949764078682007e-101
+      },
+      "log_price": {
+        "logit": 0.1261,
+        "odds_ratio": 1.134,
+        "ame_pp": 0.91,
+        "p": 4.101743747778377e-10
+      },
+      "freight_ratio_cap": {
+        "logit": 0.2333,
+        "odds_ratio": 1.263,
+        "ame_pp": 1.68,
+        "p": 0.0003966701506411974
+      },
+      "item_count": {
+        "logit": 0.5446,
+        "odds_ratio": 1.724,
+        "ame_pp": 3.92,
+        "p": 1.5694313552435069e-193
+      }
+    }
+  },
+  "total_ate_controlled": {
+    "ols_is_late_stars": -1.7127,
+    "ols_se": 0.0195,
+    "logit_or": 12.53,
+    "logit_ame_pp": 18.87
+  },
+  "stratified_matching_att": {
+    "matched_strata": 1050,
+    "matched_late_orders": 7601,
+    "att_review_stars": -1.7105,
+    "att_1star_pp": 39.34
+  }
+}

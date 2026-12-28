@@ -1,0 +1,153 @@
+{
+  "abc_xyz_counts": {
+    "X": {
+      "A": 6,
+      "B": 0,
+      "C": 0,
+      "All": 6
+    },
+    "Y": {
+      "A": 11,
+      "B": 9,
+      "C": 3,
+      "All": 23
+    },
+    "Z": {
+      "A": 0,
+      "B": 7,
+      "C": 38,
+      "All": 45
+    },
+    "All": {
+      "A": 17,
+      "B": 16,
+      "C": 41,
+      "All": 74
+    }
+  },
+  "total_categories": 74,
+  "class_a_count": 17,
+  "class_b_count": 16,
+  "class_c_count": 41,
+  "ax_count": 6,
+  "ay_count": 11,
+  "az_count": 0,
+  "top6_forecasts": [
+    {
+      "category": "health_beauty",
+      "recent_12w_gmv": 370889.4,
+      "proj_12w_gmv_base": 573174.23,
+      "proj_avg_wk_gmv": 40558.83,
+      "proj_bf_wk_gmv": 127027.13,
+      "bf_mult_2017": 3.72,
+      "bf_mult_2018_used": 3.0,
+      "abc_xyz": "AY",
+      "cv_wk_gmv": 0.606
+    },
+    {
+      "category": "watches_gifts",
+      "recent_12w_gmv": 280853.74,
+      "proj_12w_gmv_base": 341657.81,
+      "proj_avg_wk_gmv": 25843.33,
+      "proj_bf_wk_gmv": 57381.16,
+      "bf_mult_2017": 2.43,
+      "bf_mult_2018_used": 2.14,
+      "abc_xyz": "AY",
+      "cv_wk_gmv": 0.623
+    },
+    {
+      "category": "bed_bath_table",
+      "recent_12w_gmv": 226154.34,
+      "proj_12w_gmv_base": 277318.76,
+      "proj_avg_wk_gmv": 20225.65,
+      "proj_bf_wk_gmv": 54836.62,
+      "bf_mult_2017": 3.11,
+      "bf_mult_2018_used": 2.68,
+      "abc_xyz": "AX",
+      "cv_wk_gmv": 0.492
+    },
+    {
+      "category": "sports_leisure",
+      "recent_12w_gmv": 175482.08,
+      "proj_12w_gmv_base": 240782.06,
+      "proj_avg_wk_gmv": 18575.92,
+      "proj_bf_wk_gmv": 36446.92,
+      "bf_mult_2017": 2.16,
+      "bf_mult_2018_used": 1.93,
+      "abc_xyz": "AX",
+      "cv_wk_gmv": 0.487
+    },
+    {
+      "category": "computers_accessories",
+      "recent_12w_gmv": 147325.99,
+      "proj_12w_gmv_base": 203915.43,
+      "proj_avg_wk_gmv": 15030.31,
+      "proj_bf_wk_gmv": 38582.08,
+      "bf_mult_2017": 2.93,
+      "bf_mult_2018_used": 2.55,
+      "abc_xyz": "AY",
+      "cv_wk_gmv": 0.608
+    },
+    {
+      "category": "furniture_decor",
+      "recent_12w_gmv": 159461.78,
+      "proj_12w_gmv_base": 226128.58,
+      "proj_avg_wk_gmv": 16052.33,
+      "proj_bf_wk_gmv": 49552.98,
+      "bf_mult_2017": 3.47,
+      "bf_mult_2018_used": 2.98,
+      "abc_xyz": "AX",
+      "cv_wk_gmv": 0.503
+    }
+  ],
+  "forecast_window": "2018-09-03 s.d. 2018-11-25 (12 minggu penuh, mencakup Black Friday 2018)",
+  "base_12w_gmv": 3499301.28,
+  "base_12w_gmv_lo80": 3229585.09,
+  "base_12w_gmv_hi80": 3767309.05,
+  "base_12w_gmv_lo95": 3094963.99,
+  "base_12w_gmv_hi95": 3900333.71,
+  "base_12w_orders": 22679,
+  "norm_wk_gmv": 274146.86,
+  "norm_wk_orders": 1761.2,
+  "bf_wk_gmv_base": 483685.81,
+  "bf_wk_gmv_hi95": 676914.46,
+  "bf_wk_orders_base": 3306,
+  "bf_wk_mult_base": 1.78,
+  "bf_day_orders_base": 1318,
+  "weekly_rel_err_sd": 0.1781,
+  "scenarios": [
+    {
+      "scenario": "Konservatif (Slowdown -10%)",
+      "total_12w_gmv": 3125186.86,
+      "total_12w_orders": 20254,
+      "bf_week_gmv": 411132.94,
+      "bf_week_orders": 2810,
+      "bf_peak_day_orders": 1121,
+      "stock_buffer_vs_norm_wk": 1.6,
+      "carrier_peak_mult_vs_norm_day": 4.46,
+      "note": "Perlambatan makro & promo BF lebih moderat"
+    },
+    {
+      "scenario": "Base Case (ETS + Kalender)",
+      "total_12w_gmv": 3499301.28,
+      "total_12w_orders": 22679,
+      "bf_week_gmv": 483685.81,
+      "bf_week_orders": 3306,
+      "bf_peak_day_orders": 1318,
+      "stock_buffer_vs_norm_wk": 1.88,
+      "carrier_peak_mult_vs_norm_day": 5.24,
+      "note": "Tren damped 2018 + siklus gajian + BF teredam 80%"
+    },
+    {
+      "scenario": "Upside (Promo + Retensi P2)",
+      "total_12w_gmv": 3837287.68,
+      "total_12w_orders": 24869,
+      "bf_week_gmv": 580422.97,
+      "bf_week_orders": 3967,
+      "bf_peak_day_orders": 1582,
+      "stock_buffer_vs_norm_wk": 2.25,
+      "carrier_peak_mult_vs_norm_day": 6.29,
+      "note": "Lift retensi +8% (Proyek 2) & intensitas penuh BF 2017"
+    }
+  ]
+}

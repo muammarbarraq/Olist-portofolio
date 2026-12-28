@@ -1,0 +1,154 @@
+{
+  "holdout_validation": {
+    "cal_end": "2018-02-28",
+    "holdout_weeks": 26.0,
+    "cal_params": {
+      "r": 0.0166,
+      "alpha": 9.5369,
+      "a": 1.3399,
+      "b": 0.2286
+    },
+    "actual_holdout_tx": 700,
+    "pred_holdout_tx": 732.2,
+    "pct_error": 4.61
+  },
+  "full_bgnbd": {
+    "r": 0.016,
+    "alpha": 9.6915,
+    "a": 2.0154,
+    "b": 0.3501,
+    "log_likelihood": -17882.97
+  },
+  "gamma_gamma": {
+    "p": 4.4032,
+    "q": 3.457,
+    "v": 85.0189,
+    "pop_mean_aov": 152.37
+  },
+  "portfolio_12m_forward_gmv": 244763.98,
+  "portfolio_avg_hist_clv": 165.22,
+  "portfolio_avg_12m_forward_clv": 2.62,
+  "annual_baseline": {
+    "annual_new_customers": 71693,
+    "annual_first_gmv": 11530198.99,
+    "annual_whales": 6697,
+    "annual_late_first_orders": 6702,
+    "annual_low_rev_cust": 9627,
+    "annual_sticky_cat_cust": 25521,
+    "repeat_aov_overall": 148.48,
+    "repeat_aov_whale": 306.94
+  },
+  "clv_by_segment": [
+    {
+      "rfm_segment": "Champions & Loyal Repeat",
+      "customers": 861,
+      "hist_clv": 440.6,
+      "exp_tx_12m": 0.1189,
+      "exp_aov_gg": 203.6,
+      "pred_clv_12m": 20.99,
+      "total_pred_gmv_12m": 18072.26
+    },
+    {
+      "rfm_segment": "Potential Loyalists (2x Repeat)",
+      "customers": 1940,
+      "hist_clv": 250.31,
+      "exp_tx_12m": 0.0338,
+      "exp_aov_gg": 162.15,
+      "pred_clv_12m": 4.28,
+      "total_pred_gmv_12m": 8310.88
+    },
+    {
+      "rfm_segment": "High-Value One-Timers (Whales)",
+      "customers": 8469,
+      "hist_clv": 635.54,
+      "exp_tx_12m": 0.0152,
+      "exp_aov_gg": 462.5,
+      "pred_clv_12m": 7.05,
+      "total_pred_gmv_12m": 59733.47
+    },
+    {
+      "rfm_segment": "Recent One-Timers (Active Window)",
+      "customers": 21581,
+      "hist_clv": 112.86,
+      "exp_tx_12m": 0.0239,
+      "exp_aov_gg": 127.01,
+      "pred_clv_12m": 3.03,
+      "total_pred_gmv_12m": 65464.55
+    },
+    {
+      "rfm_segment": "At-Risk One-Timers (121-300d)",
+      "customers": 34428,
+      "hist_clv": 112.05,
+      "exp_tx_12m": 0.0144,
+      "exp_aov_gg": 126.49,
+      "pred_clv_12m": 1.82,
+      "total_pred_gmv_12m": 62671.75
+    },
+    {
+      "rfm_segment": "Hibernating / Lost One-Timers (>300d)",
+      "customers": 26079,
+      "hist_clv": 110.58,
+      "exp_tx_12m": 0.0093,
+      "exp_aov_gg": 125.55,
+      "pred_clv_12m": 1.17,
+      "total_pred_gmv_12m": 30511.06
+    }
+  ],
+  "simulations": [
+    {
+      "scenario": "Skenario A1: Golden Window CRM (+2 pp)",
+      "target_customers": 30050,
+      "lift_description": "+2.0 pp repeat rate (Whales + Recent Active)",
+      "assumed_aov": 193.14,
+      "incremental_orders": 601.0,
+      "incremental_gmv": 116076.68,
+      "breakeven_cac_cm20": 38.63,
+      "breakeven_cac_cm15": 28.97,
+      "breakeven_cac_cm25": 48.28
+    },
+    {
+      "scenario": "Skenario A2: Golden Window CRM (+3 pp)",
+      "target_customers": 30050,
+      "lift_description": "+3.0 pp repeat rate (Whales + Recent Active)",
+      "assumed_aov": 193.14,
+      "incremental_orders": 902.0,
+      "incremental_gmv": 174115.01,
+      "breakeven_cac_cm20": 38.63,
+      "breakeven_cac_cm15": 28.97,
+      "breakeven_cac_cm25": 48.28
+    },
+    {
+      "scenario": "Skenario B: Proteksi SLA & CX Order #1",
+      "target_customers": 6739,
+      "lift_description": "Pemulihan 70% shock review 1-2 bintang (+0.78 pp)",
+      "assumed_aov": 148.48,
+      "incremental_orders": 53.0,
+      "incremental_gmv": 7804.7,
+      "breakeven_cac_cm20": 29.7,
+      "breakeven_cac_cm15": 22.27,
+      "breakeven_cac_cm25": 37.12
+    },
+    {
+      "scenario": "Skenario C: Cross-Sell 6 Kategori Sticky (+2.5 pp)",
+      "target_customers": 25521,
+      "lift_description": "+2.5 pp pada 6 kategori sticky (voucher cross-cat)",
+      "assumed_aov": 148.48,
+      "incremental_orders": 638.0,
+      "incremental_gmv": 94733.6,
+      "breakeven_cac_cm20": 29.7,
+      "breakeven_cac_cm15": 22.27,
+      "breakeven_cac_cm25": 37.12
+    },
+    {
+      "scenario": "Program Terpadu (A1 + B + C, 75% Net)",
+      "target_customers": 71693,
+      "lift_description": "Gabungan CRM + Proteksi CX + Cross-Sell (net overlap)",
+      "assumed_aov": 169.21,
+      "incremental_orders": 969.0,
+      "incremental_gmv": 163961.23,
+      "breakeven_cac_cm20": 33.84,
+      "breakeven_cac_cm15": 25.38,
+      "breakeven_cac_cm25": 42.3
+    }
+  ]
+}
