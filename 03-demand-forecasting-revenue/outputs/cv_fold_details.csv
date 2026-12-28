@@ -1,0 +1,25 @@
+Fold,Model,WAPE,MAPE,RMSE
+Fold 1 (Feb 2018),Seasonal Naive (DOW),12.16,12.43,5769.2
+Fold 1 (Feb 2018),Holt-Winters ETS (Damped),13.08,12.5,6080.81
+Fold 1 (Feb 2018),SARIMAX + Exog,11.13,11.28,5735.25
+Fold 1 (Feb 2018),Ridge Regression (ML),13.74,13.46,6507.85
+Fold 1 (Feb 2018),HistGradientBoosting (ML),16.0,14.42,7763.01
+Fold 1 (Feb 2018),Hybrid Ensemble (ETS+Ridge),12.93,12.43,6212.15
+Fold 2 (Mar 2018),Seasonal Naive (DOW),12.13,12.39,5789.88
+Fold 2 (Mar 2018),Holt-Winters ETS (Damped),16.04,18.11,7115.88
+Fold 2 (Mar 2018),SARIMAX + Exog,21.87,24.63,9303.88
+Fold 2 (Mar 2018),Ridge Regression (ML),13.24,14.65,6114.65
+Fold 2 (Mar 2018),HistGradientBoosting (ML),17.73,18.72,7851.96
+Fold 2 (Mar 2018),Hybrid Ensemble (ETS+Ridge),14.47,16.23,6487.87
+Fold 3 (Apr 2018),Seasonal Naive (DOW),13.61,13.85,6516.23
+Fold 3 (Apr 2018),Holt-Winters ETS (Damped),15.35,14.86,7094.74
+Fold 3 (Apr 2018),SARIMAX + Exog,12.44,13.71,5700.21
+Fold 3 (Apr 2018),Ridge Regression (ML),15.01,15.67,6925.92
+Fold 3 (Apr 2018),HistGradientBoosting (ML),17.84,21.3,8630.06
+Fold 3 (Apr 2018),Hybrid Ensemble (ETS+Ridge),15.01,15.07,6902.67
+Fold 4 (Jul 2018),Seasonal Naive (DOW),25.41,31.24,9616.12
+Fold 4 (Jul 2018),Holt-Winters ETS (Damped),24.46,28.66,8930.44
+Fold 4 (Jul 2018),SARIMAX + Exog,24.95,31.84,9769.17
+Fold 4 (Jul 2018),Ridge Regression (ML),24.59,32.23,9767.06
+Fold 4 (Jul 2018),HistGradientBoosting (ML),22.4,29.42,9093.64
+Fold 4 (Jul 2018),Hybrid Ensemble (ETS+Ridge),23.84,29.62,9103.62

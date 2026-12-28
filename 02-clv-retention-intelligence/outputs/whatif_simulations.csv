@@ -1,0 +1,6 @@
+scenario,target_customers,lift_description,assumed_aov,incremental_orders,incremental_gmv,breakeven_cac_cm20,breakeven_cac_cm15,breakeven_cac_cm25
+Skenario A1: Golden Window CRM (+2 pp),30050,+2.0 pp repeat rate (Whales + Recent Active),193.14,601.0,116076.68,38.63,28.97,48.28
+Skenario A2: Golden Window CRM (+3 pp),30050,+3.0 pp repeat rate (Whales + Recent Active),193.14,902.0,174115.01,38.63,28.97,48.28
+Skenario B: Proteksi SLA & CX Order #1,6739,Pemulihan 70% shock review 1-2 bintang (+0.78 pp),148.48,53.0,7804.7,29.7,22.27,37.12
+Skenario C: Cross-Sell 6 Kategori Sticky (+2.5 pp),25521,+2.5 pp pada 6 kategori sticky (voucher cross-cat),148.48,638.0,94733.6,29.7,22.27,37.12
+"Program Terpadu (A1 + B + C, 75% Net)",71693,Gabungan CRM + Proteksi CX + Cross-Sell (net overlap),169.21,969.0,163961.23,33.84,25.38,42.3

@@ -1,0 +1,123 @@
+{
+  "audit": {
+    "total_orders_all": "99441",
+    "distinct_customer_id_all": "99441",
+    "distinct_unique_customers_all": "96096",
+    "delivered_orders": "96478.0",
+    "delivered_customer_id": "96478",
+    "delivered_unique_customers": "93358",
+    "delivered_total_gmv": "15424463.650000049",
+    "delivered_item_gmv": "13221498.109999062",
+    "min_delivered_purchase_ts": "2016-09-15 12:16:38",
+    "max_delivered_purchase_ts": "2018-08-29 15:00:37"
+  },
+  "true_repeat": {
+    "total_unique_customers": 93358.0,
+    "raw_repeat_customers": 2801.0,
+    "raw_repeat_rate_pct": 3.0,
+    "same_day_only_customers": 810.0,
+    "true_repeat_gt24h_customers": 1991.0,
+    "true_repeat_gt24h_pct": 2.13,
+    "true_repeat_gt7d_customers": 1837.0,
+    "true_repeat_gt7d_pct": 1.97,
+    "pct_of_repeats_same_day": 28.92
+  },
+  "pareto_cuts": [
+    {
+      "pct_bucket": 1,
+      "cum_customers": 934,
+      "cum_gmv": 1596094.44,
+      "cum_gmv_pct": 10.35,
+      "min_clv_in_bucket": 1097.7
+    },
+    {
+      "pct_bucket": 5,
+      "cum_customers": 4670,
+      "cum_gmv": 4134192.47,
+      "cum_gmv_pct": 26.8,
+      "min_clv_in_bucket": 469.78
+    },
+    {
+      "pct_bucket": 10,
+      "cum_customers": 9340,
+      "cum_gmv": 5901942.58,
+      "cum_gmv_pct": 38.26,
+      "min_clv_in_bucket": 318.0
+    },
+    {
+      "pct_bucket": 20,
+      "cum_customers": 18680,
+      "cum_gmv": 8258242.2,
+      "cum_gmv_pct": 53.54,
+      "min_clv_in_bucket": 208.54
+    },
+    {
+      "pct_bucket": 50,
+      "cum_customers": 46700,
+      "cum_gmv": 12459293.79,
+      "cum_gmv_pct": 80.78,
+      "min_clv_in_bucket": 107.78
+    },
+    {
+      "pct_bucket": 100,
+      "cum_customers": 93358,
+      "cum_gmv": 15424463.65,
+      "cum_gmv_pct": 100.0,
+      "min_clv_in_bucket": 9.59
+    }
+  ],
+  "freq_tiers": [
+    {
+      "tier_sort": 1,
+      "freq_tier": "1x (One-Time)",
+      "customers": 90557,
+      "cust_pct": 97.0,
+      "total_orders": 90557.0,
+      "total_gmv": 14559509.03,
+      "gmv_pct": 94.39,
+      "avg_clv": 160.78,
+      "median_clv": 105.41,
+      "avg_aov": 160.78,
+      "avg_lifespan_days": 0.0
+    },
+    {
+      "tier_sort": 2,
+      "freq_tier": "2x (Repeat)",
+      "customers": 2573,
+      "cust_pct": 2.76,
+      "total_orders": 5146.0,
+      "total_gmv": 749207.49,
+      "gmv_pct": 4.86,
+      "avg_clv": 291.18,
+      "median_clv": 218.94,
+      "avg_aov": 145.59,
+      "avg_lifespan_days": 82.0
+    },
+    {
+      "tier_sort": 3,
+      "freq_tier": "3x (Loyal)",
+      "customers": 181,
+      "cust_pct": 0.19,
+      "total_orders": 543.0,
+      "total_gmv": 78383.51,
+      "gmv_pct": 0.51,
+      "avg_clv": 433.06,
+      "median_clv": 331.11,
+      "avg_aov": 144.35,
+      "avg_lifespan_days": 145.0
+    },
+    {
+      "tier_sort": 4,
+      "freq_tier": "4x+ (VIP Repeat)",
+      "customers": 47,
+      "cust_pct": 0.05,
+      "total_orders": 232.0,
+      "total_gmv": 37363.62,
+      "gmv_pct": 0.24,
+      "avg_clv": 794.97,
+      "median_clv": 663.02,
+      "avg_aov": 171.82,
+      "avg_lifespan_days": 206.2
+    }
+  ]
+}

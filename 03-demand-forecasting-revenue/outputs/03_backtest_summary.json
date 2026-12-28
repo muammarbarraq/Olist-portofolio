@@ -1,0 +1,233 @@
+{
+  "train_start": "2017-01-09",
+  "train_end": "2018-06-03",
+  "train_days": 511,
+  "test_start": "2018-06-04",
+  "test_end": "2018-08-19",
+  "test_days": 77,
+  "test_weeks": 11,
+  "best_daily_model": "Holt-Winters ETS (Damped)",
+  "best_weekly_model": "Holt-Winters ETS (Damped)",
+  "daily_metrics": [
+    {
+      "Model": "Holt-Winters ETS (Damped)",
+      "WAPE": 18.43,
+      "MAPE": 22.29,
+      "sMAPE": 19.05,
+      "MAE": 6626.88,
+      "RMSE": 8472.18,
+      "Bias_pct": 3.57
+    },
+    {
+      "Model": "Hybrid Ensemble (ETS+Ridge)",
+      "WAPE": 19.0,
+      "MAPE": 23.55,
+      "sMAPE": 19.66,
+      "MAE": 6832.81,
+      "RMSE": 8670.58,
+      "Bias_pct": 5.65
+    },
+    {
+      "Model": "SARIMAX + Exog",
+      "WAPE": 19.87,
+      "MAPE": 25.57,
+      "sMAPE": 20.13,
+      "MAE": 7146.06,
+      "RMSE": 9514.73,
+      "Bias_pct": 15.18
+    },
+    {
+      "Model": "Ridge Regression (ML)",
+      "WAPE": 20.2,
+      "MAPE": 25.47,
+      "sMAPE": 20.86,
+      "MAE": 7263.77,
+      "RMSE": 9077.32,
+      "Bias_pct": 7.73
+    },
+    {
+      "Model": "Seasonal Naive (DOW)",
+      "WAPE": 21.29,
+      "MAPE": 27.13,
+      "sMAPE": 21.53,
+      "MAE": 7655.65,
+      "RMSE": 9834.74,
+      "Bias_pct": 12.89
+    },
+    {
+      "Model": "HistGradientBoosting (ML)",
+      "WAPE": 21.79,
+      "MAPE": 27.26,
+      "sMAPE": 22.1,
+      "MAE": 7836.67,
+      "RMSE": 9735.9,
+      "Bias_pct": 11.27
+    }
+  ],
+  "weekly_metrics": [
+    {
+      "Model": "Holt-Winters ETS (Damped)",
+      "WAPE": 14.66,
+      "MAPE": 16.15,
+      "sMAPE": 14.88,
+      "MAE": 36904.91,
+      "RMSE": 45271.42,
+      "Bias_pct": 3.57
+    },
+    {
+      "Model": "Hybrid Ensemble (ETS+Ridge)",
+      "WAPE": 15.37,
+      "MAPE": 17.18,
+      "sMAPE": 15.56,
+      "MAE": 38692.95,
+      "RMSE": 46669.58,
+      "Bias_pct": 5.65
+    },
+    {
+      "Model": "Ridge Regression (ML)",
+      "WAPE": 16.08,
+      "MAPE": 18.2,
+      "sMAPE": 16.21,
+      "MAE": 40480.97,
+      "RMSE": 48796.5,
+      "Bias_pct": 7.73
+    },
+    {
+      "Model": "SARIMAX + Exog",
+      "WAPE": 16.12,
+      "MAPE": 19.17,
+      "sMAPE": 16.14,
+      "MAE": 40574.66,
+      "RMSE": 53576.4,
+      "Bias_pct": 15.18
+    },
+    {
+      "Model": "HistGradientBoosting (ML)",
+      "WAPE": 16.75,
+      "MAPE": 19.23,
+      "sMAPE": 16.74,
+      "MAE": 42172.29,
+      "RMSE": 51716.28,
+      "Bias_pct": 11.27
+    },
+    {
+      "Model": "Seasonal Naive (DOW)",
+      "WAPE": 18.1,
+      "MAPE": 20.94,
+      "sMAPE": 18.0,
+      "MAE": 45565.72,
+      "RMSE": 55733.15,
+      "Bias_pct": 12.89
+    }
+  ],
+  "order_metrics": [
+    {
+      "Model": "SARIMAX + Exog",
+      "WAPE": 17.04,
+      "MAPE": 21.51,
+      "sMAPE": 17.42,
+      "MAE": 37.45,
+      "RMSE": 51.75,
+      "Bias_pct": 11.35
+    },
+    {
+      "Model": "Holt-Winters ETS (Damped)",
+      "WAPE": 17.47,
+      "MAPE": 19.3,
+      "sMAPE": 18.07,
+      "MAE": 38.41,
+      "RMSE": 49.66,
+      "Bias_pct": -3.36
+    },
+    {
+      "Model": "Hybrid Ensemble (ETS+Ridge)",
+      "WAPE": 17.64,
+      "MAPE": 20.29,
+      "sMAPE": 18.12,
+      "MAE": 38.78,
+      "RMSE": 49.97,
+      "Bias_pct": 0.76
+    },
+    {
+      "Model": "Ridge Regression (ML)",
+      "WAPE": 19.26,
+      "MAPE": 22.97,
+      "sMAPE": 19.78,
+      "MAE": 42.33,
+      "RMSE": 52.78,
+      "Bias_pct": 4.87
+    },
+    {
+      "Model": "Seasonal Naive (DOW)",
+      "WAPE": 19.95,
+      "MAPE": 24.12,
+      "sMAPE": 20.02,
+      "MAE": 43.85,
+      "RMSE": 56.61,
+      "Bias_pct": 10.11
+    },
+    {
+      "Model": "HistGradientBoosting (ML)",
+      "WAPE": 24.97,
+      "MAPE": 30.47,
+      "sMAPE": 25.12,
+      "MAE": 54.88,
+      "RMSE": 67.71,
+      "Bias_pct": 8.68
+    }
+  ],
+  "cv_summary": [
+    {
+      "Model": "Seasonal Naive (DOW)",
+      "CV_Mean_WAPE": 15.83,
+      "CV_Std_WAPE": 6.43,
+      "CV_Mean_MAPE": 17.48,
+      "CV_Mean_RMSE": 6922.86
+    },
+    {
+      "Model": "Hybrid Ensemble (ETS+Ridge)",
+      "CV_Mean_WAPE": 16.56,
+      "CV_Std_WAPE": 4.93,
+      "CV_Mean_MAPE": 18.34,
+      "CV_Mean_RMSE": 7176.58
+    },
+    {
+      "Model": "Ridge Regression (ML)",
+      "CV_Mean_WAPE": 16.64,
+      "CV_Std_WAPE": 5.35,
+      "CV_Mean_MAPE": 19.0,
+      "CV_Mean_RMSE": 7328.87
+    },
+    {
+      "Model": "Holt-Winters ETS (Damped)",
+      "CV_Mean_WAPE": 17.23,
+      "CV_Std_WAPE": 4.98,
+      "CV_Mean_MAPE": 18.53,
+      "CV_Mean_RMSE": 7305.47
+    },
+    {
+      "Model": "SARIMAX + Exog",
+      "CV_Mean_WAPE": 17.6,
+      "CV_Std_WAPE": 6.85,
+      "CV_Mean_MAPE": 20.37,
+      "CV_Mean_RMSE": 7627.13
+    },
+    {
+      "Model": "HistGradientBoosting (ML)",
+      "CV_Mean_WAPE": 18.49,
+      "CV_Std_WAPE": 2.74,
+      "CV_Mean_MAPE": 20.96,
+      "CV_Mean_RMSE": 8334.67
+    }
+  ],
+  "residual_diagnostics": {
+    "model": "Holt-Winters ETS (Damped)",
+    "mean_resid": -1284.97,
+    "std_resid": 8374.17,
+    "median_resid": -903.8,
+    "p10_resid": -11711.15,
+    "p90_resid": 9892.35,
+    "ljung_box_lag7_p": 0.0,
+    "ljung_box_lag14_p": 0.0
+  }
+}

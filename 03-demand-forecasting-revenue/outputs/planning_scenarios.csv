@@ -1,0 +1,4 @@
+scenario,total_12w_gmv,total_12w_orders,bf_week_gmv,bf_week_orders,bf_peak_day_orders,stock_buffer_vs_norm_wk,carrier_peak_mult_vs_norm_day,note
+Konservatif (Slowdown -10%),3125186.86,20254,411132.94,2810,1121,1.6,4.46,Perlambatan makro & promo BF lebih moderat
+Base Case (ETS + Kalender),3499301.28,22679,483685.81,3306,1318,1.88,5.24,Tren damped 2018 + siklus gajian + BF teredam 80%
+Upside (Promo + Retensi P2),3837287.68,24869,580422.97,3967,1582,2.25,6.29,Lift retensi +8% (Proyek 2) & intensitas penuh BF 2017

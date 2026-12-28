@@ -1,0 +1,7 @@
+rfm_segment,customers,hist_clv,exp_tx_12m,exp_aov_gg,pred_clv_12m,total_pred_gmv_12m
+Champions & Loyal Repeat,861,440.6,0.1189,203.6,20.99,18072.26
+Potential Loyalists (2x Repeat),1940,250.31,0.0338,162.15,4.28,8310.88
+High-Value One-Timers (Whales),8469,635.54,0.0152,462.5,7.05,59733.47
+Recent One-Timers (Active Window),21581,112.86,0.0239,127.01,3.03,65464.55
+At-Risk One-Timers (121-300d),34428,112.05,0.0144,126.49,1.82,62671.75
+Hibernating / Lost One-Timers (>300d),26079,110.58,0.0093,125.55,1.17,30511.06

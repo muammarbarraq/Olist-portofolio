@@ -1,0 +1,5 @@
+first_payment_type,customers,true_repeat_gt24h_pct,true_repeat_180d_pct,avg_first_gmv,avg_installments
+credit_card,41809,2.84,1.92,164.34,3.64
+boleto,11691,2.66,1.96,143.48,1.0
+voucher,1826,3.67,2.57,115.11,1.15
+debit_card,580,2.24,1.9,104.78,1.0

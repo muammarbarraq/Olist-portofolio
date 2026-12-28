@@ -1,0 +1,8 @@
+window_bucket,transitions,avg_order2_gmv,pct_all_repeats,pct_true_repeats,cum_pct_true_repeats
+<=1 Hari (Same-Day),853,140.85,30.45,0.0,0.0
+2-7 Hari,162,157.33,5.78,8.32,8.32
+8-30 Hari,397,155.44,14.17,20.38,28.7
+31-60 Hari,295,145.16,10.53,15.14,43.84
+61-90 Hari,200,153.74,7.14,10.27,54.11
+91-180 Hari,409,143.77,14.6,21.0,75.11
+>180 Hari,485,142.94,17.32,24.9,100.01

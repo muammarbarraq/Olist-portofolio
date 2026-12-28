@@ -1,0 +1,213 @@
+{
+  "weighted_curve": [
+    {
+      "month_offset": 0,
+      "eligible_cohorts": 20,
+      "eligible_customers": 93094,
+      "active_customers": 93094,
+      "weighted_retention_pct": 100.0,
+      "incremental_rev_per_cust": 162.17
+    },
+    {
+      "month_offset": 1,
+      "eligible_cohorts": 19,
+      "eligible_customers": 86950,
+      "active_customers": 420,
+      "weighted_retention_pct": 0.483,
+      "incremental_rev_per_cust": 0.77
+    },
+    {
+      "month_offset": 2,
+      "eligible_cohorts": 18,
+      "eligible_customers": 81001,
+      "active_customers": 273,
+      "weighted_retention_pct": 0.337,
+      "incremental_rev_per_cust": 0.52
+    },
+    {
+      "month_offset": 3,
+      "eligible_cohorts": 17,
+      "eligible_customers": 75123,
+      "active_customers": 192,
+      "weighted_retention_pct": 0.256,
+      "incremental_rev_per_cust": 0.37
+    },
+    {
+      "month_offset": 4,
+      "eligible_cohorts": 16,
+      "eligible_customers": 68617,
+      "active_customers": 176,
+      "weighted_retention_pct": 0.256,
+      "incremental_rev_per_cust": 0.37
+    },
+    {
+      "month_offset": 5,
+      "eligible_cohorts": 15,
+      "eligible_customers": 62035,
+      "active_customers": 140,
+      "weighted_retention_pct": 0.226,
+      "incremental_rev_per_cust": 0.38
+    },
+    {
+      "month_offset": 6,
+      "eligible_cohorts": 14,
+      "eligible_customers": 55261,
+      "active_customers": 128,
+      "weighted_retention_pct": 0.232,
+      "incremental_rev_per_cust": 0.37
+    },
+    {
+      "month_offset": 7,
+      "eligible_cohorts": 13,
+      "eligible_customers": 48973,
+      "active_customers": 102,
+      "weighted_retention_pct": 0.208,
+      "incremental_rev_per_cust": 0.27
+    },
+    {
+      "month_offset": 8,
+      "eligible_cohorts": 12,
+      "eligible_customers": 42131,
+      "active_customers": 86,
+      "weighted_retention_pct": 0.204,
+      "incremental_rev_per_cust": 0.32
+    },
+    {
+      "month_offset": 9,
+      "eligible_cohorts": 11,
+      "eligible_customers": 36793,
+      "active_customers": 59,
+      "weighted_retention_pct": 0.16,
+      "incremental_rev_per_cust": 0.26
+    },
+    {
+      "month_offset": 10,
+      "eligible_cohorts": 10,
+      "eligible_customers": 29733,
+      "active_customers": 75,
+      "weighted_retention_pct": 0.252,
+      "incremental_rev_per_cust": 0.36
+    },
+    {
+      "month_offset": 11,
+      "eligible_cohorts": 9,
+      "eligible_customers": 25405,
+      "active_customers": 56,
+      "weighted_retention_pct": 0.22,
+      "incremental_rev_per_cust": 0.32
+    },
+    {
+      "month_offset": 12,
+      "eligible_cohorts": 8,
+      "eligible_customers": 21401,
+      "active_customers": 36,
+      "weighted_retention_pct": 0.168,
+      "incremental_rev_per_cust": 0.26
+    }
+  ],
+  "ipt_summary": [
+    {
+      "segment": "Order 1 -> 2 (All incl. Same-Day)",
+      "n_transitions": 2801,
+      "mean_days": 81.21,
+      "median_days": 28.98,
+      "p25_days": 0.0,
+      "p75_days": 126.26,
+      "p90_days": 246.31
+    },
+    {
+      "segment": "Order 1 -> 2 (True Repeat >24h)",
+      "n_transitions": 1948,
+      "mean_days": 116.75,
+      "median_days": 76.76,
+      "p25_days": 24.23,
+      "p75_days": 179.56,
+      "p90_days": 292.65
+    },
+    {
+      "segment": "Order 2 -> 3 (All incl. Same-Day)",
+      "n_transitions": 228,
+      "mean_days": 62.77,
+      "median_days": 37.99,
+      "p25_days": 1.69,
+      "p75_days": 85.05,
+      "p90_days": 187.32
+    },
+    {
+      "segment": "Order 2 -> 3 (True Repeat >24h)",
+      "n_transitions": 172,
+      "mean_days": 83.17,
+      "median_days": 55.0,
+      "p25_days": 22.03,
+      "p75_days": 117.03,
+      "p90_days": 203.84
+    },
+    {
+      "segment": "All Transitions (True Repeat >24h)",
+      "n_transitions": 2198,
+      "mean_days": 112.34,
+      "median_days": 71.41,
+      "p25_days": 23.22,
+      "p75_days": 171.2,
+      "p90_days": 280.81
+    }
+  ],
+  "ipt_buckets_o12": [
+    {
+      "window_bucket": "<=1 Hari (Same-Day)",
+      "transitions": 853,
+      "avg_order2_gmv": 140.85,
+      "pct_all_repeats": 30.45,
+      "pct_true_repeats": 0.0,
+      "cum_pct_true_repeats": 0.0
+    },
+    {
+      "window_bucket": "2-7 Hari",
+      "transitions": 162,
+      "avg_order2_gmv": 157.33,
+      "pct_all_repeats": 5.78,
+      "pct_true_repeats": 8.32,
+      "cum_pct_true_repeats": 8.32
+    },
+    {
+      "window_bucket": "8-30 Hari",
+      "transitions": 397,
+      "avg_order2_gmv": 155.44,
+      "pct_all_repeats": 14.17,
+      "pct_true_repeats": 20.38,
+      "cum_pct_true_repeats": 28.7
+    },
+    {
+      "window_bucket": "31-60 Hari",
+      "transitions": 295,
+      "avg_order2_gmv": 145.16,
+      "pct_all_repeats": 10.53,
+      "pct_true_repeats": 15.14,
+      "cum_pct_true_repeats": 43.84
+    },
+    {
+      "window_bucket": "61-90 Hari",
+      "transitions": 200,
+      "avg_order2_gmv": 153.74,
+      "pct_all_repeats": 7.14,
+      "pct_true_repeats": 10.27,
+      "cum_pct_true_repeats": 54.11
+    },
+    {
+      "window_bucket": "91-180 Hari",
+      "transitions": 409,
+      "avg_order2_gmv": 143.77,
+      "pct_all_repeats": 14.6,
+      "pct_true_repeats": 21.0,
+      "cum_pct_true_repeats": 75.11
+    },
+    {
+      "window_bucket": ">180 Hari",
+      "transitions": 485,
+      "avg_order2_gmv": 142.94,
+      "pct_all_repeats": 17.32,
+      "pct_true_repeats": 24.9,
+      "cum_pct_true_repeats": 100.01
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "audit": {
+    "total_orders": 99441,
+    "delivered_orders": 96478.0,
+    "deliv_missing_approved": 14.0,
+    "deliv_missing_carrier": 2.0,
+    "deliv_missing_customer": 8.0,
+    "deliv_complete_ts": 96455.0,
+    "anom_approved_before_purchase": 0.0,
+    "anom_carrier_before_approved": 1350.0,
+    "anom_customer_before_carrier": 23.0,
+    "deliv_multi_seller": 1275.0,
+    "deliv_multi_item": 9635.0
+  },
+  "status": [
+    {
+      "order_status": "delivered",
+      "n": 96478,
+      "pct": 97.02
+    },
+    {
+      "order_status": "shipped",
+      "n": 1107,
+      "pct": 1.11
+    },
+    {
+      "order_status": "canceled",
+      "n": 625,
+      "pct": 0.63
+    },
+    {
+      "order_status": "unavailable",
+      "n": 609,
+      "pct": 0.61
+    },
+    {
+      "order_status": "invoiced",
+      "n": 314,
+      "pct": 0.32
+    },
+    {
+      "order_status": "processing",
+      "n": 301,
+      "pct": 0.3
+    },
+    {
+      "order_status": "created",
+      "n": 5,
+      "pct": 0.01
+    },
+    {
+      "order_status": "approved",
+      "n": 2,
+      "pct": 0.0
+    }
+  ],
+  "date_range": {
+    "min_dt": "2016-09-15 12:16:38",
+    "max_dt": "2018-08-29 15:00:37"
+  },
+  "leadtime_by_group": [
+    {
+      "delivery_group": "Tepat Waktu (On-Time)",
+      "orders": 87290,
+      "order_share_pct": 91.8,
+      "mean_s1_approval": 0.39,
+      "med_s1_approval": 0.01,
+      "p90_s1_approval": 1.37,
+      "mean_s2_seller": 2.63,
+      "med_s2_seller": 1.78,
+      "p90_s2_seller": 5.69,
+      "mean_s3_carrier": 7.91,
+      "med_s3_carrier": 6.93,
+      "p90_s3_carrier": 15.09,
+      "mean_total_lead": 10.93,
+      "med_total_lead": 9.79,
+      "p90_total_lead": 19.32,
+      "mean_promised_lead": 23.9,
+      "mean_delay_vs_est": -12.97,
+      "med_delay_vs_est": -12.3,
+      "seller_breach_rate_pct": 7.52
+    },
+    {
+      "delivery_group": "Terlambat (Late)",
+      "orders": 7792,
+      "order_share_pct": 8.2,
+      "mean_s1_approval": 0.5,
+      "med_s1_approval": 0.02,
+      "p90_s1_approval": 1.57,
+      "mean_s2_seller": 5.35,
+      "med_s2_seller": 3.02,
+      "p90_s2_seller": 13.42,
+      "mean_s3_carrier": 25.68,
+      "med_s3_carrier": 23.92,
+      "p90_s3_carrier": 42.61,
+      "mean_total_lead": 31.53,
+      "med_total_lead": 29.18,
+      "p90_total_lead": 47.94,
+      "mean_promised_lead": 21.97,
+      "mean_delay_vs_est": 9.56,
+      "med_delay_vs_est": 5.81,
+      "seller_breach_rate_pct": 27.31
+    }
+  ],
+  "overall": {
+    "n_clean": 95082,
+    "mean_s1": 0.4,
+    "med_s1": 0.01,
+    "p90_s1": 1.39,
+    "mean_s2": 2.85,
+    "med_s2": 1.85,
+    "p90_s2": 6.02,
+    "mean_s3": 9.36,
+    "med_s3": 7.11,
+    "p90_s3": 18.95,
+    "mean_tot": 12.62,
+    "med_tot": 10.27,
+    "p90_tot": 23.16,
+    "mean_prom": 23.74,
+    "med_prom": 23.24,
+    "mean_diff": -11.13,
+    "med_diff": -11.59,
+    "late_rate_pct": 8.2,
+    "late_orders": 7792.0,
+    "breach_rate_pct": 9.14,
+    "breach_orders": 8688.0,
+    "late_rate_given_breach": 24.49,
+    "late_rate_given_no_breach": 6.56,
+    "share_late_with_breach": 27.31,
+    "share_late_carrier_only": 72.69,
+    "late_caused_purely_by_seller": 897.0,
+    "late_caused_by_both": 1231.0
+  }
+}
